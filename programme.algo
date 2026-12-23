@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Algo>
-    <description courant="DEBUT_ALGORITHME" texte=""/>
+    <description courant="AFFICHER troisieme_note" texte=""/>
     <extension extnom="inactif"/>
     <fonction fctcode="" fctetat="inactif"/>
     <F2 F2para="" F2defaut="" F2etat="inactif" F2lignes=""/>
@@ -11,7 +11,15 @@
         <item algoitem="premiere_note EST_DU_TYPE NOMBRE" code="1#NOMBRE#premiere_note"/>
         <item algoitem="deuxieme_note EST_DU_TYPE NOMBRE" code="1#NOMBRE#deuxieme_note"/>
         <item algoitem="troisieme_note EST_DU_TYPE NOMBRE" code="1#NOMBRE#troisieme_note"/>
+        <item algoitem="moyenne EST_DU_TYPE NOMBRE" code="1#NOMBRE#moyenne"/>
     </item>
-    <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo"/>
+    <item algoitem="DEBUT_ALGORITHME" code="101#debutalgo">
+        <item algoitem="LIRE premiere_note" code="2#premiere_note#pasliste"/>
+        <item algoitem="AFFICHER premiere_note" code="3#premiere_note#0#pasliste"/>
+        <item algoitem="LIRE deuxieme_note" code="2#deuxieme_note#pasliste"/>
+        <item algoitem="AFFICHER deuxieme_note" code="3#deuxieme_note#0#pasliste"/>
+        <item algoitem="LIRE troisieme_note" code="2#troisieme_note#pasliste"/>
+        <item algoitem="AFFICHER troisieme_note" code="3#troisieme_note#0#pasliste"/>
+    </item>
     <item algoitem="FIN_ALGORITHME" code="102#finalgo"/>
 </Algo>
