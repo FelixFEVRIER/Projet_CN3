@@ -2,10 +2,10 @@
 <Algo>
     <description courant="AFFICHER troisieme_note" texte=""/>
     <extension extnom="inactif"/>
-    <fonction fctcode="" fctetat="inactif"/>
-    <F2 F2para="" F2defaut="" F2etat="inactif" F2lignes=""/>
+    <fonction fctetat="inactif" fctcode=""/>
+    <F2 F2lignes="" F2para="" F2defaut="" F2etat="inactif"/>
     <repere repcode="-10#10#-10#10#2#2" repetat="inactif"/>
-    <param totalBoucles="5000000" arrondiAuto="vrai" epaisseurPoint="2" totalAffichages="1000" epaisseurLigne="2" maxBoucle="500000" nbDecimales="8"/>
+    <param totalAffichages="1000" epaisseurLigne="2" epaisseurPoint="2" arrondiAuto="vrai" nbDecimales="8" maxBoucle="500000" totalBoucles="5000000"/>
     <item algoitem="FONCTIONS_UTILISEES" code="200#declarationfonctions"/>
     <item algoitem="VARIABLES" code="100#declarationsvariables">
         <item algoitem="premiere_note EST_DU_TYPE NOMBRE" code="1#NOMBRE#premiere_note"/>
@@ -19,7 +19,10 @@
         <item algoitem="LIRE deuxieme_note" code="2#deuxieme_note#pasliste"/>
         <item algoitem="AFFICHER deuxieme_note" code="3#deuxieme_note#0#pasliste"/>
         <item algoitem="LIRE troisieme_note" code="2#troisieme_note#pasliste"/>
-        <item algoitem="AFFICHER troisieme_note" code="3#troisieme_note#0#pasliste"/>
+        <item algoitem="AFFICHER troisieme_note" code="3#troisieme_note#1#pasliste"/>
+        <item algoitem="moyenne PREND_LA_VALEUR (premiere_note+deuxieme_note+troisieme_note)/3" code="5#moyenne#(premiere_note+deuxieme_note+troisieme_note)/3#pasliste"/>
+        <item algoitem="AFFICHER &quot;Valeur de la moyenne : &quot;" code="4#Valeur de la moyenne : #1"/>
+        <item algoitem="AFFICHER moyenne" code="3#moyenne#0#pasliste"/>
     </item>
     <item algoitem="FIN_ALGORITHME" code="102#finalgo"/>
 </Algo>
